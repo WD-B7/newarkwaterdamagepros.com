@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves directory index files natively.
+# No rules needed. Add real cross-domain or legacy redirects here if they are ever required.
